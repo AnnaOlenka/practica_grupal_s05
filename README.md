@@ -4,6 +4,11 @@
 Asignatura: Desarrollo de Aplicaciones Web (IS093A) — Semana 05  
 
 ---
+## **Integrantes**
+- Alarcón Mendoza Estiven Rodrigo
+-	Calderon Leiva Anna Olenka
+-	Cruz Cruz Alexander Jhon
+-	Martinez Casas Cristhian Emilio
 
 ## Árbol de Componentes y Flujo de Props/Children
 
